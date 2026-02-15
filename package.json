@@ -10,7 +10,11 @@
   },
   "dependencies": {
     "@google/genai": "^1.41.0",
+    "file-saver": "^2.0.5",
+    "jspdf": "^4.1.0",
+    "jspdf-autotable": "^5.0.7",
     "lucide-react": "^0.564.0",
+    "pdfjs-dist": "^5.4.624",
     "react": "^19.2.4",
     "react-dom": "^19.2.4"
   },
